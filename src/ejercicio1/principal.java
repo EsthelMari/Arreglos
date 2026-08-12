@@ -13,6 +13,9 @@ public class principal {
         System.out.println("Los datos multiplicados son: ");
         util.multArreglo(numeros, 2);
         util.imprimir(numeros);
+        System.out.println("Los datos sumados son: ");
+        util.sumArreglo(numeros, 5);
+        util.imprimir(numeros);
     }
 
 }
