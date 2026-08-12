@@ -10,6 +10,9 @@ public class principal {
         util.leer(numeros);
         System.out.println("Los datos son");
         util.imprimir(numeros);
+        System.out.println("Los datos multiplicados son: ");
+        util.multArreglo(numeros, 2);
+        util.imprimir(numeros);
     }
 
 }
